@@ -23,6 +23,13 @@ Contributor: [#6](https://github.com/PyDevices/omnipython-lvgl/pull/6),
 [#58](https://github.com/PyDevices/omnipython-lvgl/pull/58),
 [#60](https://github.com/PyDevices/omnipython-lvgl/pull/60).
 
+## Also
+
+**[HearAble](https://github.com/nuraci/hearAble)**: Italian live subtitles on broadcast
+television, about a second behind the voice, with no cloud service. It reads the audio straight
+off the receiver's DVB demux and runs speech recognition on a fanless mini PC. Built with AI
+agents and measured on real hardware. [Website](https://nuraci.github.io/HearAble/)
+
 ## Earlier
 
 In 2014 I wrote [Goat-IDE](https://github.com/nuraci/Goat-IDE), an editor for embedded
