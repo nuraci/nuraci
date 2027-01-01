@@ -1,9 +1,12 @@
 # Nunzio Raciti
 
-A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents,
-with every claim checked on real hardware.
+Embedded engineer. I build firmware and developer tools by directing AI agents, and I check the
+results on real hardware.
 
 ## What I'm building: Copper and Code
+
+A visual GUI builder and firmware for low-cost touch boards, written by directing AI agents and
+checked on real hardware.
 
 - **[Copper and Code Studio](https://github.com/Copper-And-Code/copper-and-code-studio)**:
   a visual GUI builder for MicroPython + LVGL, with a simulator and an MCP server for AI
